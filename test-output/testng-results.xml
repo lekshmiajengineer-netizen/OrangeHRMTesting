@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-10T17:49:54 IST" name="Default suite" finished-at="2026-12-10T17:52:16 IST" duration-ms="141667">
+    <groups>
+    </groups>
+    <test started-at="2026-12-10T17:49:54 IST" name="Default test" finished-at="2026-12-10T17:52:16 IST" duration-ms="141667">
+      <class name="test.LogInTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:49:54 IST" name="setUp" finished-at="2026-12-10T17:50:02 IST" duration-ms="7719" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLogIn()[pri:1, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:02 IST" name="validLogIn" finished-at="2026-12-10T17:50:04 IST" duration-ms="1972" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLogIn -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:04 IST" name="setUp" finished-at="2026-12-10T17:50:09 IST" duration-ms="5114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLogIn()[pri:2, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:09 IST" name="invalidLogIn" finished-at="2026-12-10T17:50:10 IST" duration-ms="713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogIn -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:10 IST" name="setUp" finished-at="2026-12-10T17:50:52 IST" duration-ms="42514" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validUsername()[pri:3, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:52 IST" name="validUsername" finished-at="2026-12-10T17:50:55 IST" duration-ms="2676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validUsername -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:50:55 IST" name="setUp" finished-at="2026-12-10T17:51:01 IST" duration-ms="5390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validPassword()[pri:4, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:51:01 IST" name="validPassword" finished-at="2026-12-10T17:51:03 IST" duration-ms="2477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validPassword -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:51:03 IST" name="setUp" finished-at="2026-12-10T17:51:13 IST" duration-ms="10368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyUsername()[pri:5, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:51:13 IST" name="emptyUsername" finished-at="2026-12-10T17:51:16 IST" duration-ms="2456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyUsername -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:51:16 IST" name="setUp" finished-at="2026-12-10T17:52:06 IST" duration-ms="49780" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyPassword()[pri:6, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:52:06 IST" name="emptyPassword" finished-at="2026-12-10T17:52:07 IST" duration-ms="1005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyPassword -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:52:07 IST" name="setUp" finished-at="2026-12-10T17:52:13 IST" duration-ms="6635" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="bothEmpty()[pri:7, instance:test.LogInTest@59474f18]" started-at="2026-12-10T17:52:13 IST" name="bothEmpty" finished-at="2026-12-10T17:52:16 IST" duration-ms="2765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bothEmpty -->
+      </class> <!-- test.LogInTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
