@@ -24,13 +24,13 @@ public class BaseClass {
 		
 	}
 	
-	@AfterMethod
+	/*fterMethod
 	
 	public void tearDown()
 	{
 		driver.quit();
 	
-	}
+	}*/
 	
 
 }
